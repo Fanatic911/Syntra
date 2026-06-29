@@ -1,0 +1,14 @@
+[
+  {
+    "version": "v2.0.0",
+    "description": "Major update:\n- Default profile picture: DefaultPicture.png\n- Admins can promote users to admin\n- Rate limiting on login, signup, posts, comments, and likes\n- Username hover = profile preview\n- 3-dot menu on usernames (ban, rename, delete)\n- /update page for the changelog\n- Superpost: colored admin posts, always at the top\n- Pinned posts\n- Redesigned and coordinated interface",
+    "author": "Syntra",
+    "date": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "version": "v1.0.0",
+    "description": "Initial release:\n- User authentication (login/signup)\n- Basic post creation and feed functionality\n- Commenting and liking system\n- User profile pages\n- Basic database integration",
+    "author": "Syntra",
+    "date": "2024-12-01T00:00:00.000Z"
+  }
+]

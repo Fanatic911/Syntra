@@ -1,0 +1,30 @@
+SYNTRA v3 SETUP
+===============
+
+1. Install dependencies:
+   npm install
+
+2. Create the main admin account:
+   node utils/createAdmin.js YourUsername YourPassword
+
+3. Start the server:
+   node server.js
+
+The forum runs on port 3000 by default.
+Settings are stored in settings.json (auto-created on first run).
+
+USER STORAGE
+------------
+  Users/Admin/<id>/    - Admin accounts
+  Users/Default/<id>/  - Regular user accounts
+
+When an admin promotes a user, their folder moves from
+Users/Default/<id> to Users/Admin/<id> automatically.
+Demotion reverses this.
+
+ADMIN PANEL
+-----------
+Visit /admin when logged in as an admin.
+Tabs: Controls | Users | Threads | Database
+
+The Database tab lets you browse and view all raw JSON files.
