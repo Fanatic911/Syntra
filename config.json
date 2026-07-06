@@ -1,0 +1,10 @@
+{
+  "siteActive": true,
+  "signupActive": true,
+  "captchaActive": true,
+  "postingActive": true,
+  "commentingActive": true,
+  "likingActive": true,
+  "deletingActive": true,
+  "banningActive": true
+}

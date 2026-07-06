@@ -1,0 +1,21 @@
+{
+  "siteActive": true,
+  "signupActive": true,
+  "captchaActive": true,
+  "postingActive": true,
+  "commentingActive": true,
+  "likingActive": true,
+  "deletingActive": true,
+  "banningActive": true,
+  "blockedCountries": [],
+  "categories": [
+    "Important",
+    "News",
+    "Community"
+  ],
+  "siteName": "Syntra",
+  "siteDescription": "A space of freedom, without oppression.",
+  "mainAdminId": 1,
+  "captchaProvider": "local",
+  "tokenExpiryMinutes": 60
+}

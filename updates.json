@@ -1,0 +1,14 @@
+[
+  {
+    "version": "v1.2.0",
+    "description": "Security & quality-of-life update:\n- Fixed several security vulnerabilities (details kept private for safety)\n- Passwords are now hashed instead of stored in plain text\n- Replaced the old account cookie with a proper session token system that expires automatically (default 1h, configurable by admins)\n- Added \"Disconnect All Sessions\" and \"Delete My Account\" to your profile settings\n- Admins can now force-reset a user's sessions from the Users tab, a profile page, or the post/comment \"...\" menu\n- Removed the internal storage path from public profiles and the user API\n- Admin panel now remembers which tab you were on after performing an action\n- Added support for Cloudflare Turnstile, hCaptcha and Google reCAPTCHA as alternative captcha providers (falls back to the built-in local captcha automatically if keys are missing/invalid)\n- General performance and code cleanup",
+    "author": "Syntra",
+    "date": "2026-07-04T00:00:00.000Z"
+  },
+  {
+    "version": "v1.0.0",
+    "description": "Initial release of Syntra, an open-source, lightweight forum platform designed for simplicity and ease of installation:\n- User authentication (login/signup)\n- Basic post creation and feed functionality\n- Streamlined commenting and liking system\n- User profile pages\n- Basic database integration\n- Optimized for quick deployment and user-friendly setup",
+    "author": "Syntra",
+    "date": "2026-06-29T00:00:00.000Z"
+  }
+]

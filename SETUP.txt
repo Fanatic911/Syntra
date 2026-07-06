@@ -1,0 +1,52 @@
+SYNTRA v1.2 SETUP
+=================
+
+1. Install dependencies:
+   npm install
+
+2. Generate default profile picture:
+   node utils/createDefaultPfp.js
+
+3. Create the main admin account:
+   node utils/createAdmin.js YourUsername YourPassword
+
+4. (Optional) Third-party captcha providers:
+   Copy .env.example to .env and fill in keys for Cloudflare Turnstile,
+   hCaptcha, or Google reCAPTCHA if you want to use one of them instead of
+   the built-in local captcha. Then pick the provider in the admin panel
+   under Controls > Captcha Provider. If the keys are missing or invalid,
+   Syntra automatically falls back to the local captcha.
+
+5. Start the server:
+   node server.js
+
+The forum runs on port 3000 by default.
+Settings are stored in settings.json (auto-created on first run).
+
+USER STORAGE
+------------
+  Users/Admin/<id>/    - Admin accounts
+  Users/Default/<id>/  - Regular user accounts
+
+When an admin promotes a user, their folder moves from
+Users/Default/<id> to Users/Admin/<id> automatically.
+Demotion reverses this.
+
+AUTHENTICATION
+--------------
+Passwords are hashed (scrypt) before being stored. Sessions use a random
+token stored in an httpOnly cookie ("sid") rather than the account id, and
+expire after a configurable duration (default: 1 hour, set in the admin
+panel under Controls > Session Duration).
+
+Users can disconnect all of their own sessions or delete their own account
+from their profile settings page (/dashboard). Admins can force-reset a
+user's sessions from the Users tab, a profile page's Admin Actions, or the
+"..." menu on any of their posts/comments.
+
+ADMIN PANEL
+-----------
+Visit /admin when logged in as an admin.
+Tabs: Controls | Users | Threads | Database
+
+The Database tab lets you browse and view all raw JSON files.

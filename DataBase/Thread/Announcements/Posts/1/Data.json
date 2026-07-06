@@ -1,0 +1,15 @@
+[
+  {
+    "Id": 1,
+    "Thread": "Announcements",
+    "Title": "First Release. V1!",
+    "Content": "Introducing the v1.0.0 release of Syntra, a lightweight, open-source platform that streamlines the process of creating and hosting your own forum.",
+    "Author": "Fanatic",
+    "AuthorId": 1,
+    "CreatedAt": "2026-06-29T23:06:10.763Z",
+    "Likes": [],
+    "Pinned": true,
+    "Superpost": true,
+    "Deleted": false
+  }
+]
